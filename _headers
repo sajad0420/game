@@ -4,5 +4,7 @@
   Cache-Control: no-cache
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
-/game-a1f2ea331be8.js
+/audio/*
+  Cache-Control: public, max-age=31536000, immutable
+/game-5ba73a1655ed.js
   Cache-Control: public, max-age=31536000, immutable
