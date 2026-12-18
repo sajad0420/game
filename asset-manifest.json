@@ -1,0 +1,329 @@
+{
+  "project": "NEON SIEGE",
+  "version": 67,
+  "build": "n005-static-split-09de50eb7c11",
+  "entry": "index.html",
+  "offlineExportRetainedAt": ".",
+  "externalRequests": [],
+  "chunks": [
+    {
+      "path": "assets/app.3330cf8f2838.css",
+      "sha256": "3330cf8f2838598e0bb47f82d56d316027c6242122eef9136ee683f7eb7231c5",
+      "bytes": 37212
+    },
+    {
+      "path": "assets/boot.77b8b1a021a8.js",
+      "sha256": "77b8b1a021a8fed57f0eb03fde1385903dac769c67d746952c49194b67d9938c",
+      "bytes": 1920
+    },
+    {
+      "path": "assets/game.4786091b9869.js",
+      "sha256": "4786091b9869747432349146b3da1c6c9ec559dcacd29a558a21fc96ee0cd003",
+      "bytes": 827631
+    },
+    {
+      "path": "assets/telemetry.40eb45ab1d3c.js",
+      "sha256": "40eb45ab1d3c9a6c87c1929a5ab0ba838af887d443b8d3b91ed8c7a718199096",
+      "bytes": 8502
+    }
+  ],
+  "dependencyGraph": {
+    "index.html": [
+      "assets/app.3330cf8f2838.css",
+      "assets/telemetry.40eb45ab1d3c.js",
+      "assets/boot.77b8b1a021a8.js",
+      "assets/game.4786091b9869.js"
+    ],
+    "assets/boot.77b8b1a021a8.js": [
+      "assets/game.4786091b9869.js",
+      "sw67.js"
+    ],
+    "assets/game.4786091b9869.js": [
+      "assets/0403d186b1381ae68925.webp",
+      "assets/2191b95e351886519e43.webp",
+      "assets/3444e74755adbec22e2a.webp",
+      "assets/4a0a5df948f2cf3c5814.webp",
+      "assets/7a5d62682cfa078fa04d.webp",
+      "assets/838ef8ebae7815b36c2b.webp",
+      "assets/8dfdcd092e3dff894a01.webp",
+      "assets/99da15c9d647bf2b9ecb.webp",
+      "assets/a8ef044e29c81a1a5552.webp",
+      "assets/b08822218990e77433e1.webp",
+      "assets/c1019ec13e20b2d1d84e.webp",
+      "assets/d5cc9161ce62b1b44b89.webp",
+      "assets/d64feaaccff2fd788275.webp",
+      "assets/e33f4eb9bc7317a24f87.webp",
+      "assets/f260b4c0836ef07bfe55.webp",
+      "assets/e569fb1966e010b1ad3c.png"
+    ],
+    "assets/telemetry.40eb45ab1d3c.js": []
+  },
+  "mediaCount": 52,
+  "media": [
+    {
+      "path": "assets/0403d186b1381ae68925.webp",
+      "sha256": "0403d186b1381ae689255e4c185cb2af27c93c8fc33524525a8de404687f501f",
+      "bytes": 2491292
+    },
+    {
+      "path": "assets/2191b95e351886519e43.webp",
+      "sha256": "2191b95e351886519e4342281d07967299e30d94f1dcbb6a5886927a9120cfd3",
+      "bytes": 535292
+    },
+    {
+      "path": "assets/3444e74755adbec22e2a.webp",
+      "sha256": "3444e74755adbec22e2a84eb35f6eae6ea7b594e2fa9ec78b6a6e59eb4cf6e79",
+      "bytes": 381440
+    },
+    {
+      "path": "assets/4a0a5df948f2cf3c5814.webp",
+      "sha256": "4a0a5df948f2cf3c5814633122cf2a0cd2499a510718b48349037fb79cb6ef0e",
+      "bytes": 368950
+    },
+    {
+      "path": "assets/7a5d62682cfa078fa04d.webp",
+      "sha256": "7a5d62682cfa078fa04dd8a2bf9c0491992122aa47f0693c58a5655391c952f4",
+      "bytes": 197940
+    },
+    {
+      "path": "assets/838ef8ebae7815b36c2b.webp",
+      "sha256": "838ef8ebae7815b36c2bd2d34e42d3249f1a15c55291e9d83fd9afdb4a4aa792",
+      "bytes": 312704
+    },
+    {
+      "path": "assets/8dfdcd092e3dff894a01.webp",
+      "sha256": "8dfdcd092e3dff894a01d55916274d8d85d3bfacc2725d748ebdbbcfa5468638",
+      "bytes": 1361544
+    },
+    {
+      "path": "assets/99da15c9d647bf2b9ecb.webp",
+      "sha256": "99da15c9d647bf2b9ecb19884a3dac45f9486f4ec3264813b21b9834deea6f04",
+      "bytes": 2083876
+    },
+    {
+      "path": "assets/a8ef044e29c81a1a5552.webp",
+      "sha256": "a8ef044e29c81a1a55523a735c686241290499e151cd0608d5614b31abdbabc5",
+      "bytes": 2120
+    },
+    {
+      "path": "assets/b08822218990e77433e1.webp",
+      "sha256": "b08822218990e77433e1399d750d821011bd2404f6560dad560fa7ec21fc55fb",
+      "bytes": 2075512
+    },
+    {
+      "path": "assets/c1019ec13e20b2d1d84e.webp",
+      "sha256": "c1019ec13e20b2d1d84ee3d190b0cb0ffec688c9d4bf6c687c9bc0d425abf490",
+      "bytes": 382900
+    },
+    {
+      "path": "assets/d5cc9161ce62b1b44b89.webp",
+      "sha256": "d5cc9161ce62b1b44b8928675d7f1b54128ef43ec323d76adf27059514f9547a",
+      "bytes": 580368
+    },
+    {
+      "path": "assets/d64feaaccff2fd788275.webp",
+      "sha256": "d64feaaccff2fd78827541dfc6f9ae5b3178d61cb4fdfc798f9e4bc8c38e0a02",
+      "bytes": 382512
+    },
+    {
+      "path": "assets/e33f4eb9bc7317a24f87.webp",
+      "sha256": "e33f4eb9bc7317a24f87dccb32a30fafc59feae12c4ff802e99503162c0d90da",
+      "bytes": 1391766
+    },
+    {
+      "path": "assets/f260b4c0836ef07bfe55.webp",
+      "sha256": "f260b4c0836ef07bfe551f80d94759b0b3d95ab0e0fea56438da83cb838499c4",
+      "bytes": 560196
+    },
+    {
+      "path": "assets/e569fb1966e010b1ad3c.png",
+      "sha256": "e569fb1966e010b1ad3cb1628deba63890ebe33437c313bbf1516e2f058b5e64",
+      "bytes": 2087107
+    },
+    {
+      "path": "audio/00-acc4d00a13e4.mp3",
+      "sha256": "acc4d00a13e47c0f22399b6d27a5092762167e9170a973c638e8fc4ce3e09f4d",
+      "bytes": 21645
+    },
+    {
+      "path": "audio/01-996b311b2766.mp3",
+      "sha256": "996b311b27669b851a0be295d966b6b8e52477295b7b4c5b162f53ead89f9c96",
+      "bytes": 12765
+    },
+    {
+      "path": "audio/02-5a1c13b103b7.mp3",
+      "sha256": "5a1c13b103b7b8a179c1f8a40c73b34837bc0962f8e14480d0740654182fcdc2",
+      "bytes": 12765
+    },
+    {
+      "path": "audio/03-5983ed5663ca.mp3",
+      "sha256": "5983ed5663ca5cee54e7fc04cd66d00193d7ac93bb3a1fc00ba72689174b0f93",
+      "bytes": 14925
+    },
+    {
+      "path": "audio/04-d93c830d098c.mp3",
+      "sha256": "d93c830d098cb65c2867d11a335b8208b54dd85b5aa9074f66f4955176253385",
+      "bytes": 25485
+    },
+    {
+      "path": "audio/05-ad5f35be101d.mp3",
+      "sha256": "ad5f35be101d437a6c09f17d1ee84ead89a543b7ce145b1a2539cc17a64175ae",
+      "bytes": 23085
+    },
+    {
+      "path": "audio/06-1c209304c14d.mp3",
+      "sha256": "1c209304c14d950c2d2cdc47fdc3f2d3e0ac0a2481861b372c4c9eaa49e6584c",
+      "bytes": 24045
+    },
+    {
+      "path": "audio/07-c6293e336bfc.mp3",
+      "sha256": "c6293e336bfcede59fa937da22c74adb7aa08787a269e397685d5e8c91aa93b1",
+      "bytes": 30045
+    },
+    {
+      "path": "audio/08-49bcffedf15f.mp3",
+      "sha256": "49bcffedf15f4884b2949d567740c3aaa569759d45fe7cb213c7658063bdf59a",
+      "bytes": 19965
+    },
+    {
+      "path": "audio/09-00a7172df090.mp3",
+      "sha256": "00a7172df090349c0fe3b3aa006fbb44daba2bfff0afa22d74dee79f0113e43a",
+      "bytes": 21885
+    },
+    {
+      "path": "audio/10-8c63a3a91875.mp3",
+      "sha256": "8c63a3a918759148e08b0792df3829986ce62364c491f55f8f36f00230559b98",
+      "bytes": 24765
+    },
+    {
+      "path": "audio/11-a58195906e7e.mp3",
+      "sha256": "a58195906e7e8f5fb8c1e63bca4e957c0d5b2c164a2d5e323f4af49202190745",
+      "bytes": 25965
+    },
+    {
+      "path": "audio/12-997aec416197.mp3",
+      "sha256": "997aec41619750887cd63eb837f0b57792dd9dee36a7845917bbae1ab711f0d4",
+      "bytes": 28605
+    },
+    {
+      "path": "audio/13-88f6b7ad0c34.mp3",
+      "sha256": "88f6b7ad0c34d3c5fe3e29417a6b1eec7ffbcf3970ab4bd2a6fc382c56067e9d",
+      "bytes": 14205
+    },
+    {
+      "path": "audio/14-f4a1acc731fc.mp3",
+      "sha256": "f4a1acc731fccb279de8613b909c0a7b40941100d181b5918aadc3828f34afe4",
+      "bytes": 19485
+    },
+    {
+      "path": "audio/15-c64146ae2fe3.mp3",
+      "sha256": "c64146ae2fe3a4d007f1cb93a89ca03712e0fc6f39fa252938073ca2cd4793ac",
+      "bytes": 22365
+    },
+    {
+      "path": "audio/16-53b16565b6b5.mp3",
+      "sha256": "53b16565b6b5846f346640a46ba8d17db1011f14708a5f00a241332073ed5981",
+      "bytes": 14685
+    },
+    {
+      "path": "audio/17-cd19986b43cf.mp3",
+      "sha256": "cd19986b43cf7a8b740fdd0a1197d825e3a40432584bc695429d7e0476f6f7af",
+      "bytes": 20205
+    },
+    {
+      "path": "audio/18-d468bc05afa2.mp3",
+      "sha256": "d468bc05afa201a7436ce31bfd48030137732f38c49a646dd9394f6bb14ce2d2",
+      "bytes": 23805
+    },
+    {
+      "path": "audio/19-3aa9652ee6f1.mp3",
+      "sha256": "3aa9652ee6f190ffe2f5cb1f80a84941071230e4f1eabf0ebe79f489475fe60a",
+      "bytes": 18525
+    },
+    {
+      "path": "audio/20-c3e394fba498.mp3",
+      "sha256": "c3e394fba4980e411c4931d6b1866c0923a983d3c344f2fce8287edb6dce576c",
+      "bytes": 22605
+    },
+    {
+      "path": "audio/21-a1cc93f4732a.mp3",
+      "sha256": "a1cc93f4732af4ebba58f895f991e432a95fa7477942254603ae122ba7f1275c",
+      "bytes": 17085
+    },
+    {
+      "path": "audio/22-590d7458e503.mp3",
+      "sha256": "590d7458e50322b9269b0785f36f307901bd7ad088360027a274795734d9594e",
+      "bytes": 18765
+    },
+    {
+      "path": "audio/23-d94d5eb9e65d.mp3",
+      "sha256": "d94d5eb9e65d56d6746b62555f119822cdf7ee8af47148578e83d5a6a15bd92e",
+      "bytes": 19485
+    },
+    {
+      "path": "audio/24-ca9f0eea25e7.mp3",
+      "sha256": "ca9f0eea25e7a924cec23aacb1cf3908cf471392b9462f68f68a6604099ebc04",
+      "bytes": 22365
+    },
+    {
+      "path": "audio/25-0ec1b9428013.mp3",
+      "sha256": "0ec1b9428013d69c9c6645822721a1b87934df9de0dffea5e428ff504ef4d284",
+      "bytes": 17565
+    },
+    {
+      "path": "audio/26-138ebfb2ed70.mp3",
+      "sha256": "138ebfb2ed701bb22658cdb428ce6bc8d0335c26861e26956d36b93561696fd8",
+      "bytes": 13965
+    },
+    {
+      "path": "audio/27-55c43b0f5959.mp3",
+      "sha256": "55c43b0f59595347d4470f882f4f04bbc0aa2b738618327cb6c497e8c4861039",
+      "bytes": 22125
+    },
+    {
+      "path": "audio/28-bef5f498b561.mp3",
+      "sha256": "bef5f498b561fae6430bd3cce8791cfe99d6b971ce68148d33afdd0e5a30b57e",
+      "bytes": 19005
+    },
+    {
+      "path": "audio/29-23c00653d87e.mp3",
+      "sha256": "23c00653d87e7e16e97ad894e530518c1b3b9c18d39d6bb1f0139097c434f890",
+      "bytes": 28365
+    },
+    {
+      "path": "audio/30-a3ebcf4c2110.mp3",
+      "sha256": "a3ebcf4c21101f4999d503feb9a9aef700144f212b685f52980082b9224ddb37",
+      "bytes": 23085
+    },
+    {
+      "path": "audio/31-e412df8abbb4.mp3",
+      "sha256": "e412df8abbb45e823074c9980f1a3fe0b8beba47be6ef74ff2db5b80f386cf4c",
+      "bytes": 27645
+    },
+    {
+      "path": "audio/32-d5ee6696fa7c.mp3",
+      "sha256": "d5ee6696fa7c13629389fca2844c8386ebf07e17e0e7708486815a8daeeb65b8",
+      "bytes": 22365
+    },
+    {
+      "path": "audio/33-a920537c2a59.mp3",
+      "sha256": "a920537c2a590cd1f04a640bc9359524bd48fa7e3bc003fa30eb66ec5d572a38",
+      "bytes": 23805
+    },
+    {
+      "path": "audio/34-52e85adb563f.mp3",
+      "sha256": "52e85adb563f93ddbaef99d838fcca7a2c5806b9a6113ff0d12de291f94333f5",
+      "bytes": 24045
+    },
+    {
+      "path": "audio/35-9518f6c28eb6.mp3",
+      "sha256": "9518f6c28eb6314452d52149c0f54e8b5edc1533044fd27d7a6db238d15472a2",
+      "bytes": 27405
+    }
+  ],
+  "totals": {
+    "criticalChunkBytes": 875265,
+    "entryBytes": 15803,
+    "mediaBytes": 15964419
+  }
+}

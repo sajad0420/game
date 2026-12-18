@@ -2,9 +2,11 @@
   Cache-Control: no-cache
 /index.html
   Cache-Control: no-cache
+/status.html
+  Cache-Control: no-cache
+/sw67.js
+  Cache-Control: no-cache
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
 /audio/*
-  Cache-Control: public, max-age=31536000, immutable
-/game-8bf76911b3ed.js
   Cache-Control: public, max-age=31536000, immutable
